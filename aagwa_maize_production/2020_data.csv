@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NHGQSXV6');</script>
+
+  <!-- Required meta tags -->
+  <meta charset="UTF-8">
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+  <meta name="viewport" content="width=device-width, initial-scale=4.0">
+  <meta name="viewport" content="initial-scale=0.8, zoom=10%, width=device-width, target-densitydpi=high-dpi">
+
+  <!-- <meta http-equiv="X-UA-Compatible" content="ie=edge"> -->
+  <title>Africa Agriculture Watch</title>
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css"/>
+  <!-- Fontawesome Fonts -->
+  <link rel="stylesheet" href="css/all.min.css"/>
+  <!-- ionicons CSS -->
+  <link rel="stylesheet" href="css/ionicons.min.css"/>
+  <!-- flaticon CSS -->
+  <link rel="stylesheet" href="css/flaticon.css"/>
+  <!-- Chart CSS -->
+  <link rel="stylesheet" href="css/Chart.min.css"/>
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="css/magnific-popup.css"/>
+  <!-- owl-carousel -->
+  <link rel="stylesheet" href="css/owl.carousel.min.css"/>
+  <!-- wow -->
+  <link rel="stylesheet" href="css/wow.css"/>
+  <!-- Slick -->
+  <link rel="stylesheet" href="css/slick-theme.css"/>
+  <link rel="stylesheet" href="css/slick.css"/>
+  <!-- REVOLUTION STYLE SHEETS -->
+  <link rel="stylesheet" type="text/css" href="revslider/css/rs6.css">
+  <!-- Xamin custom -->
+  <link rel="stylesheet" href="css/xamin-style.css?v=0.73204800 1755815610"/>
+  <!-- Responsive -->
+  <link rel="stylesheet" href="css/responsive.css?v=0.73205300 1755815610"/>
+  <link rel="stylesheet" href="css/login-register.css?v=0.73205500 1755815610"/>
+  <style>
+  img.logo {     width: 120px !important;  height:75px; }
+      #slider-1-slide-1-layer-7,#slider-1-slide-1-layer-8
+      {
+          margin-left:6.75px !important;
+      }
+
+       @media(max-width:1550px)
+      {
+        #slider-1-slide-1-layer-7, #slider-1-slide-1-layer-9, #slider-1-slide-1-layer-11
+        {
+          margin-top:0px !important;
+        }
+        #slider-1-slide-1-layer-8, #slider-1-slide-1-layer-10, #slider-1-slide-1-layer-12
+        {
+          margin-top:0px !important;
+        }
+      }
+      @media(max-width:672px)
+      {
+        #slider-1-slide-1-layer-9, #slider-1-slide-1-layer-10
+        {
+           margin-left:10px !important;
+        }
+      }
+      @media(max-width:800px)
+      {
+        #slider-1-slide-1-layer-7, #slider-1-slide-1-layer-8
+        {
+           margin-left:45px !important;
+        }
+      }
+      @media(max-width:1000px)
+      {
+
+        #slider-1-slide-1-layer-7, #slider-1-slide-1-layer-8
+        {
+           margin-left:50px !important;
+        }
+      }
+      @media(min-width:1000px) and (max-width:1256px)
+      {
+
+        #slider-1-slide-1-layer-7, #slider-1-slide-1-layer-8
+        {
+           margin-left:76px !important;
+        }
+      }
+      @media(max-width:1000px)
+      {
+
+        #slider-1-slide-1-layer-3
+        {
+           margin-top:45px !important;
+        }
+      }
+
+
+body{
+  overflow: hidden !important;
+  background-color: #080815;
+}
+
+@media(max-width:600px)
+{
+
+  #slider-1-slide-1-layer-1
+  {
+     font-size:30px !important;
+     line-height: 45px !important;
+  }
+  #slider-1-slide-1-layer-2
+  {
+    line-height: 20px !important;
+    font-size: 16px !important;
+    margin: 56px 0px 0px !important;
+  }
+}
+@media(max-width:1000px)
+{
+
+  #slider-1-slide-1-layer-2
+  {
+    line-height: 20px !important;
+    font-size: 16px !important;
+    margin: 124px 0px 0px !important;
+  }
+}
+
+@media(min-width:700px) and (max-width:992px)
+{
+  #myVideo {
+    width: 90% !important;
+    height: 80% !important;
+  }
+
+}
+
+@media(max-width:767px)
+{
+  .copyright {
+    position: absolute;
+    right: 5px;
+    bottom: 0px;
+  }
+  #contact_and_numbers .contact_em{
+    position: relative !important;
+    top: -20px !important;
+  }
+
+}
+
+#myVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 70px;
+    width: 100%;
+    height: 100%;
+    background: #080815 !important;
+}
+
+button:focus {
+    outline: none !important;
+}
+
+.modal-title{
+font-size: 28px !important;
+}
+.foot a{
+font-size: 14px;
+}
+.foot a:hover{
+color: #76ad3c;
+}
+
+.data_use
+{
+  margin-bottom: 15px;
+}
+
+.data_use, .data_use th, .data_use td
+{
+  border: none !important;
+  text-align: left ;
+}
+.registerBox input[type=checkbox] {
+    margin-bottom: 0px;
+}
+
+.error_login {
+display: none;
+color: red;
+font-size: 15px;
+text-align: center;
+line-height: 22px;
+margin-bottom: 7px;
+}
+
+.error_email_reset_pwd {
+display: none;
+color: red;
+font-size: 15px;
+text-align: center;
+line-height: 22px;
+margin-bottom: 7px;
+}
+
+.register-alert{
+font-size: 16px;
+margin: auto;
+text-align: center;
+}
+
+.info_alert{
+  position: absolute;
+top: 45px;
+width: 100%;
+}
+
+.close {
+    position: relative;
+    left: 10px;
+}
+
+.form_loader {
+  position: absolute;
+  top: 20%;
+  left: 10%;
+}
+
+.logo_text{
+color: white;
+border: 6px double /*#bdcc00*/ #5b5e00;
+padding: 3px 13px;
+font-size: 25px;
+}
+.logo_text{
+  color: white;
+  border: 6px double #5b5e00;
+  outline: 3px solid #9ba203;
+  padding: 3px 16px;
+  font-size: 25px;
+}
+
+.logo_text_ag{
+font-size: 46px;
+}
+
+.logo_text_a2063{
+font-size: 14px;
+color: white;
+}
+
+@media(max-width:997px)
+{
+  .info_alert {
+     position: absolute !important;
+     top: 150px !important;
+ }
+}
+
+@media(min-width:976px)
+{
+  .align_rs {
+    position: relative;
+    left: 70px;
+ }
+}
+
+@media(max-width:350px)
+{
+  .signIn {
+    position: relative;
+    left: 65px;
+ }
+}
+
+.signIn{
+  color: #f3fe24 !important;
+  background: none !important;
+}
+
+rs-mask-wrap {
+    overflow: visible !important;
+}
+    </style>
+    <script src="js/jquery-3.4.1.min.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RB0N88H7XH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RB0N88H7XH');
+</script>
+
+<style>
+#covid_banner{
+  text-align: center;
+  box-shadow: -1px -1px 6px 0px #999;
+  color:#001613 !important;
+  /* position: fixed; */
+  z-index: 800;
+  top: 0;
+  left: 0;
+  right: 0;
+  color: white;
+  text-align: center;
+  margin-bottom:0px;
+  border:none;
+  /* border: 1px solid #BBB; */
+  background: /*#f2f7ed*/#c1c10f;
+  border-radius:0px;
+  padding: 2px;
+}
+#covid_banner span {
+    font-size: 20px;
+    line-height: 20px;
+    color:  /*#324058*/#070812;
+    margin: 0px 0 13px 0px;
+    font-weight: bold;
+}
+.alert-dismissible .close {
+    position: inherit !important;
+    top: -16px !important;
+  }
+</style>
+</head>
+    <body>
+
+
+   <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NHGQSXV6"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+      <div id="covid_banner" class="alert alert-success alert-dismissible">
+       <a href="#" class="close" aria-label="close">&times;</a>
+      <span>New releases: 2025 Barley, Beans, Maize, Millet, Rice, Sorghum, and Wheat predictions for 11 countries
+      </span>
+	  
+     </div>
+	 
+        <!-- Header -->
+        <header class="style-one style-two" id="main-header">
+          <div class="row info_alert">
+
+        
+          </div>
+            <div class="container-fluid main-header">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <nav class="navbar navbar-expand-lg navbar-light">
+                            <!-- <a class="navbar-brand" href="/agwaa"> <img class="img-fluid logo" src="images/logo_agwa.PNG" alt="xamin" /> </a> -->
+                            <a class="navbar-brand" > <img style="width: 230px !important; height: 97px !important;" class="img-fluid logo" src="images/logo_agwa_white.png" alt="xamin" /> </a>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <div class="menu-main-menu-container">
+                                </div>
+                            </div>
+                            <div class="sub-main" style="position:absolute;right:36px;">
+                                <nav aria-label="breadcrumb">
+                                    <!-- <div class="button signIn" data-toggle="modal" onclick="openLoginModal();">SIGN IN
+                                     </div> -->
+									 <a href="home" class="button btn btn-default btn-login" style="background: #080815; border: #c1c10f 1px solid; color: #c1c10f; font-weight: bold; padding: 9px 29px 9px 27px; font-size: 21px;">
+                                      START
+                                      <!-- <span style="font-size: 27px;top: 2px;">&nbsp;&nbsp;&#62;</span> -->
+                                     </a>
+                                     <!-- <a  href="" style="color:white;font-weight:bold;"data-toggle="modal" onclick="openLoginModal();">SIGN IN </a> -->
+
+                                </nav>
+
+
+
+                                <div class="modal fade login" id="loginModal"  style="z-index:100000000000 !important;">
+                                  <div class="modal-dialog login animated">
+                                      <div class="modal-content">
+                                         <div class="modal-header">
+                                                <h3 class="modal-title">Login</h3>
+                                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                                                </div>
+                                            <div class="modal-body">
+                                                <div class="box">
+                                                     <div class="content">
+                                                        <div class="error"></div>
+                                                        <div class="form loginBox">
+                                                            <form method="POST" id="loginForm" accept-charset="UTF-8">
+                                                            <input id="email_login" class="form-control" type="text" placeholder=" Email" name="email_login">
+                                                            <input id="pass_login" class="form-control" type="password" placeholder=" Password" name="pass_login">
+                                                            <div class="error_login">
+                                                                Incorrect email or password. Try again.
+                                                            </div>
+                                                            <input class="btn btn-default btn-login" type="submit" name="submit_login" value="Login">
+                                                            <div style="text-align:center;"><a href="javascript: showForgotPassForm();">Forgot your password ?</a></div>
+                                                            </form>
+                                                            <script type="text/javascript">
+                                                                                                                        </script>
+                                                        </div>
+                                                     </div>
+                                                </div>
+
+                                                <div class="box">
+                                                    <div class="content" >
+                                                     <div class="form registerBox" style="display:none;">
+
+                                                        <form method="POST" id="signupForm" action="index.php">
+
+                                                        <label>Name</label><br/>
+                                                        <input class="form-control" type="text" name="name" id="name"/>
+
+                                                        <label id="lab_affiliation">Affiliation</label><br/>
+                                                        <select name="affiliation">
+                                                          <option value="Government">Government</option>
+                                                          <option name="Education">Education</option>
+                                                          <option name="Private Sector">Private Sector</option>
+                                                          <option name="Research">Research</option>
+                                                          <option name="Non-profit">Non-profit</option>
+                                                          <option name="Other">Other</option>
+                                                        </select>
+
+                                                        <label id="lab_organization_name">Organization name</label><br/>
+                                                        <input class="form-control" type="text" name="organization">
+
+                                                        <label>Area of expertise</label><br/>
+                                                        <input class="form-control" type="text" name="area_of_expertise">
+
+                                                        <label>How do you intend to use the data ?</label><br/>
+                                                        <table class="data_use">
+                                                          <tr>
+                                                            <th><label for="data_use_research">Research</label></th>
+                                                            <td><input class="form-control" type="checkbox" name="intended_use_of_the_data[]" id="data_use_research" value="Research"></td>
+                                                            <th><label for="data_use_education">Education</label></th>
+                                                            <td><input class="form-control" type="checkbox" name="intended_use_of_the_data[]" id="data_use_education" value="Education"></td>
+                                                          </tr>
+                                                          <tr>
+                                                            <th><label for="data_use_publications">Publications</label></th>
+                                                            <td><input class="form-control" type="checkbox" name="intended_use_of_the_data[]" id="data_use_publications" value="Publications"></td>
+                                                            <th><label for="data_use_advocacy">Advocacy</label></th>
+                                                            <td><input class="form-control" type="checkbox" name="intended_use_of_the_data[]" id="data_use_advocacy" value="Advocacy"></td>
+                                                          </tr>
+                                                          <tr>
+                                                            <th><label for="data_use_policy">Policy-making</label></th>
+                                                            <td><input class="form-control" type="checkbox" name="intended_use_of_the_data[]" id="data_use_policy" value="Policy-making"></td>
+                                                            <th><label for="data_use_other">Others</label></th>
+                                                            <td><input class="form-control" type="checkbox" name="intended_use_of_the_data[]" id="data_use_other" value="Others"></td>
+                                                          </tr>
+                                                        </table>
+
+                                                        <div style="display:none;" id="div_data_use_other_text">
+                                                          <label for="data_use_other">Advise on the intended use of the data</label>
+                                                          <input class="form-control" type="text" name="other_intended_use_of_data" id="data_use_other_text">
+                                                        </div>
+
+                                                        <label id="lab_email">Email</label><br/>
+                                                        <input class="form-control" type="email" name="email">
+
+                                                        <label>Password</label><br/>
+                                                        <input class="form-control" type="password" name="pass" id="pass_input">
+
+                                                        <label>Confirm Password</label><br/>
+                                                        <input class="form-control" type="password" name="pass_confirm" id="pass_input_confirm">
+
+
+                                                        <!-- <input class="form-control" type="checkbox" id="terms_of_use" name="terms_of_use">
+                                                        <label for="terms_of_use" id="lab_terms_of_use">I have read and I accept the <a href="terms-of-use">Terms of Use</a>.</label> -->
+                                                        <input class="btn btn-default btn-register" type="submit"  value="Create account" name="register_form" id="register_btn"><br/>
+
+                                                      </form>
+                                                      <div class="form_loader">
+                                                      <img src="images/ajax_loader.gif" id="form_loading_img" style="display:none;">
+                                                      </div>
+
+                                                                                                              </div>
+                                                    </div>
+                                                </div>
+                                                <div class="box">
+                                                    <div class="content " >
+                                                     <div class="form forgotPassword" style="display:none;">
+                                                        <form method="POST" id="resetPassForm" action="index.php" accept-charset="UTF-8">
+                                                        <input id="email_reset_pwd" class="form-control" type="text" placeholder="Email address" name="email_reset_pwd">
+                                                        <div class="error_email_reset_pwd">
+                                                            The email you’ve entered doesn’t match any account.
+                                                        </div>
+                                                        <input class="btn btn-default btn-reset" type="submit" value="Reset" name="submit_reset_pass">
+                                                        </form>
+                                                        <script type="text/javascript">
+                                                                                                                </script>
+                                                                                                                </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <div class="forgot login-footer">
+                                                    <span>Looking to
+                                                         <a href="javascript: showRegisterForm();">create an account ?</a>
+                                                    </span>
+                                                </div>
+                                                <div class="forgot register-footer" style="display:none">
+                                                     <span>Already have an account?</span>
+                                                     <a href="javascript: showLoginForm();">Login</a>
+                                                </div>
+                                                <div class="forgot forgot-password-footer" style="display:none">
+                                                     <a href="javascript: showLoginForm();">Login</a>
+                                                </div>
+                                            </div>
+                                      </div>
+                                  </div>
+                              </div>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Header End-->
+        <div class="iq-banner" style="background: #070913;">
+            <!-- START xamin 1 REVOLUTION SLIDER 6.1.0 -->
+            <p class="rs-p-wp-fix"></p>
+            <rs-module-wrap id="rev_slider_1_1_wrapper" data-alias="xamin-1" data-source="gallery" style="background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
+                <rs-module id="rev_slider_1_1" class=" rs-ov-hidden" style="display:none;" data-version="6.1.0">
+                    <rs-slides>
+                        <rs-slide data-key="rs-1" data-title="Slide" data-anim="ei:d;eo:d;s:1000;r:0;t:fade;sl:0;" data-firstanim="t:fade;sl:12;">
+                          <img src="" alt="transparent" data-lazyload="revslider/assets/transparent.png" data-parallax="off" class="rev-slidebg" data-no-retina>
+                              <video autoplay muted loop id="myVideo">
+                                <source src="revslider/assets/africa.mp4" type="video/mp4">
+                                Your browser does not support HTML5 video.
+                              </video>
+                            <!--
+                                -->
+                            <h2
+                                id="slider-1-slide-1-layer-1"
+                                class="rs-layer"
+                                data-type="text"
+                                data-rsp_ch="on"
+                                data-xy="xo:70px,70px,70px,33px;y:m;yo:-50px,-50px,-50px,-137px;"
+                                data-text="w:normal;s:55,55,55,55;l:75,75,75,75;fw:700;"
+                                data-frame_0="y:100%;"
+                                data-frame_0_mask="u:t;"
+                                data-frame_1="st:300;sp:1200;sR:300;"
+                                data-frame_1_mask="u:t;"
+                                data-frame_999="o:0;st:w;sR:7500;"
+                                style="z-index:8;font-family:Lato;margin-top:-40px;"
+                                >Africa <br/>Agriculture<br/>Watch
+                            </h2>
+
+                            <!--
+                                -->
+                            <rs-layer
+                                id="slider-1-slide-1-layer-2"
+                                data-type="text"
+                                data-color="#e9e2a6"
+                                data-rsp_ch="on"
+                                data-xy="xo:70px,70px,70px,33px;y:m;yo:61px,61px,61px,-43px;"
+                                data-text="w:normal;s:20;l:30,30,30,24;"
+                                data-frame_0="y:100%;"
+                                data-frame_0_mask="u:t;"
+                                data-frame_1="st:600;sp:1200;sR:600;"
+                                data-frame_1_mask="u:t;"
+                                data-frame_999="o:0;st:w;sR:7200;"
+                                style="z-index:9;font-family:Karla;margin-top:105px;"
+                                >
+                                <!-- A predictive modeling platform to foster <br> informed decision-making
+                                 processes <br> for the  African Agricultural sector -->
+                                A web-based platform that combines remote <br> sensing data and machine
+                                learning techniques <br> for informed decision-making in African food <br/> production systems
+                            </rs-layer>
+
+
+                        </rs-slide>
+                    </rs-slides>
+                    <rs-static-layers>
+
+                    </rs-static-layers>
+                    <rs-progress class="rs-bottom" style="visibility: hidden !important;"></rs-progress>
+                </rs-module>
+            </rs-module-wrap>
+            <!-- END REVOLUTION SLIDER -->
+
+
+        </div>
+        <!--banner End -->
+
+        <!-- Contact and numbers-->
+        <div class="row" id="contact_and_numbers">
+          <div class="col-md-4 contact_em">
+            <!-- <div>
+              <i class="fa fa-envelope text-center"></i>
+              <a href="mailto:aagwa@akademiya2063.org" class="email_color_site">aagwa@akademiya2063.org</a>
+            </div> -->
+            <div style="margin-top: 40px;">
+              <i class="fa fa-envelope text-center"></i>
+              <a href="mailto:info@aagwa.org" class="email_color_site">info@aagwa.org</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <span class="copyright">©
+              <a href="https://akademiya2063.org" target="_blank">AKADEMIYA2063</a>
+            </span>
+          </div>
+          <div class="col-md-4">
+            <table>
+              <tr>
+                <td class="tit_le align_rs">Countries</td>
+                <td class="tit_le">Crops</td>
+              </tr>
+              <tr>
+                <td class="tit_le_val align_rs">47</td>
+                <td class="tit_le_val">11</td>
+              </tr>
+            <table>
+          </div>
+        </div>
+
+
+
+        <!-- jQuery, Popper JS -->
+        <script src="js/jquery-3.4.1.min.js"></script>
+        <script src="js/popper.min.js"></script>
+        <!-- Bootstrap JS -->
+        <script src="js/bootstrap.min.js"></script>
+        <!-- Validate JS -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.1/jquery.validate.min.js"></script>
+        <script src="js/validations.js?v=0.73214800 1755815610"></script>
+        <!-- Appear JS -->
+        <script src="js/appear.js"></script>
+        <!-- Countdown JS -->
+        <script src="js/countdown.js"></script>
+        <!-- CountTo JS -->
+        <script src="js/jquery.countTo.js"></script>
+        <!-- Magnific Popup JS -->
+        <script src="js/magnific-popup/jquery.magnific-popup.min.js"></script>
+        <!-- Owl Carousel JS -->
+        <script src="js/owl.carousel.min.js"></script>
+        <!-- Chart JS -->
+        <script src="js/Chart.min.js"></script>
+        <script src="js/Chart.bundle.min.js"></script>
+        <!-- Slick JS -->
+        <script src="js/slick.min.js"></script>
+        <!-- Wow JS -->
+        <script src="js/wow.min.js"></script>
+        <!-- Isotope JS-->
+        <script src="js/isotope.pkgd.min.js"></script>
+        <!-- REVOLUTION SLIDER JS-->
+        <script src="revslider/js/revolution.tools.min.js"></script>
+        <script src="revslider/js/rs6.min.js"></script>
+        <script src="js/revslider-custom.js"></script>
+        <!-- Custom JS-->
+        <script src="js/xamin-custom2.js?v=0.73215000 1755815610"></script>
+        <script src="js/login-register.js?v=0.73215100 1755815610"></script>
+        <script>
+        $("#covid_banner .close").click(function () {
+                $("#covid_banner .close").alert("close");
+                // $(".ovrllay").css("marginTop", "0px");
+              });
+        </script>
+
+
+</body>
+
+</html>
+

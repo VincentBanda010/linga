@@ -1,0 +1,25 @@
+# [file name]: environment_linga_gpu.yml
+name: linga
+channels:
+  - conda-forge
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - cudatoolkit=11.8  # Critical: Matches the PyTorch CUDA version
+  - cudnn=8.9.2.26  # NVIDIA's CUDA Deep Neural Network library
+  - gdal
+  - geopandas
+  - rasterio
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn
+  - jupyter
+  - pip
+  - pip:
+    - segment-anything-eo
+    - torch==2.0.1+cu118  # Explicitly install PyTorch with CUDA 11.8 support
+    - torchvision==0.15.2+cu118
+    - tensorflow  # This will install the GPU version if it detects CUDA
